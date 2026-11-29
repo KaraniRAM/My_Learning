@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/KaraniRAM/My_Learning/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KaraniRAM/My_Learning/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/KaraniRAM/My_Learning/tree/master/0134-gas-station) |
+| [0200-number-of-islands](https://github.com/KaraniRAM/My_Learning/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/KaraniRAM/My_Learning/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/KaraniRAM/My_Learning/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/KaraniRAM/My_Learning/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/KaraniRAM/My_Learning/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/KaraniRAM/My_Learning/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/KaraniRAM/My_Learning/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/KaraniRAM/My_Learning/tree/master/0200-number-of-islands) |
 | [0980-unique-paths-iii](https://github.com/KaraniRAM/My_Learning/tree/master/0980-unique-paths-iii) |
 | [0994-rotting-oranges](https://github.com/KaraniRAM/My_Learning/tree/master/0994-rotting-oranges) |
 | [1572-matrix-diagonal-sum](https://github.com/KaraniRAM/My_Learning/tree/master/1572-matrix-diagonal-sum) |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/KaraniRAM/My_Learning/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/KaraniRAM/My_Learning/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/KaraniRAM/My_Learning/tree/master/0322-coin-change) |
 | [0994-rotting-oranges](https://github.com/KaraniRAM/My_Learning/tree/master/0994-rotting-oranges) |
@@ -227,9 +230,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/KaraniRAM/My_Learning/tree/master/0200-number-of-islands) |
 | [2076-process-restricted-friend-requests](https://github.com/KaraniRAM/My_Learning/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/KaraniRAM/My_Learning/tree/master/2076-process-restricted-friend-requests) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/KaraniRAM/My_Learning/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
