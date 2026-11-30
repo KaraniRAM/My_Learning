@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0980-unique-paths-iii](https://github.com/KaraniRAM/My_Learning/tree/master/0980-unique-paths-iii) |
 | [0986-interval-list-intersections](https://github.com/KaraniRAM/My_Learning/tree/master/0986-interval-list-intersections) |
 | [0994-rotting-oranges](https://github.com/KaraniRAM/My_Learning/tree/master/0994-rotting-oranges) |
+| [1357-apply-discount-every-n-orders](https://github.com/KaraniRAM/My_Learning/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/KaraniRAM/My_Learning/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1572-matrix-diagonal-sum](https://github.com/KaraniRAM/My_Learning/tree/master/1572-matrix-diagonal-sum) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/KaraniRAM/My_Learning/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/KaraniRAM/My_Learning/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/KaraniRAM/My_Learning/tree/master/0904-fruit-into-baskets) |
+| [1357-apply-discount-every-n-orders](https://github.com/KaraniRAM/My_Learning/tree/master/1357-apply-discount-every-n-orders) |
 | [3934-smallest-unique-subarray](https://github.com/KaraniRAM/My_Learning/tree/master/3934-smallest-unique-subarray) |
 ## String
 |  |
@@ -244,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/KaraniRAM/My_Learning/tree/master/0200-number-of-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/KaraniRAM/My_Learning/tree/master/1971-find-if-path-exists-in-graph) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/KaraniRAM/My_Learning/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
