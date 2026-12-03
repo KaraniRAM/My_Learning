@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/KaraniRAM/My_Learning/tree/master/0322-coin-change) |
 | [0994-rotting-oranges](https://github.com/KaraniRAM/My_Learning/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/KaraniRAM/My_Learning/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/KaraniRAM/My_Learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/KaraniRAM/My_Learning/tree/master/1971-find-if-path-exists-in-graph) |
 ## Greedy
 |  |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/KaraniRAM/My_Learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/KaraniRAM/My_Learning/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/KaraniRAM/My_Learning/tree/master/2076-process-restricted-friend-requests) |
 ## Depth-First Search
@@ -254,9 +256,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/KaraniRAM/My_Learning/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/KaraniRAM/My_Learning/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/KaraniRAM/My_Learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/KaraniRAM/My_Learning/tree/master/1971-find-if-path-exists-in-graph) |
 ## Design
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/KaraniRAM/My_Learning/tree/master/1357-apply-discount-every-n-orders) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/KaraniRAM/My_Learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/KaraniRAM/My_Learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
