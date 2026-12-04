@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/KaraniRAM/My_Learning/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/KaraniRAM/My_Learning/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/KaraniRAM/My_Learning/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0496-next-greater-element-i](https://github.com/KaraniRAM/My_Learning/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/KaraniRAM/My_Learning/tree/master/0904-fruit-into-baskets) |
 | [0980-unique-paths-iii](https://github.com/KaraniRAM/My_Learning/tree/master/0980-unique-paths-iii) |
 | [0986-interval-list-intersections](https://github.com/KaraniRAM/My_Learning/tree/master/0986-interval-list-intersections) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/KaraniRAM/My_Learning/tree/master/0424-longest-repeating-character-replacement) |
+| [0496-next-greater-element-i](https://github.com/KaraniRAM/My_Learning/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/KaraniRAM/My_Learning/tree/master/0904-fruit-into-baskets) |
 | [1202-smallest-string-with-swaps](https://github.com/KaraniRAM/My_Learning/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/KaraniRAM/My_Learning/tree/master/1357-apply-discount-every-n-orders) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/KaraniRAM/My_Learning/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/KaraniRAM/My_Learning/tree/master/0032-longest-valid-parentheses) |
+| [0496-next-greater-element-i](https://github.com/KaraniRAM/My_Learning/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/KaraniRAM/My_Learning/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/KaraniRAM/My_Learning/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/KaraniRAM/My_Learning/tree/master/1021-remove-outermost-parentheses) |
@@ -273,4 +276,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/KaraniRAM/My_Learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/KaraniRAM/My_Learning/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
