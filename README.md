@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/KaraniRAM/My_Learning/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/KaraniRAM/My_Learning/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/KaraniRAM/My_Learning/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/KaraniRAM/My_Learning/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/KaraniRAM/My_Learning/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/KaraniRAM/My_Learning/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KaraniRAM/My_Learning/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -44,11 +45,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/KaraniRAM/My_Learning/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/KaraniRAM/My_Learning/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/KaraniRAM/My_Learning/tree/master/0078-subsets) |
 | [0301-remove-invalid-parentheses](https://github.com/KaraniRAM/My_Learning/tree/master/0301-remove-invalid-parentheses) |
 | [0980-unique-paths-iii](https://github.com/KaraniRAM/My_Learning/tree/master/0980-unique-paths-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/KaraniRAM/My_Learning/tree/master/0078-subsets) |
 | [0190-reverse-bits](https://github.com/KaraniRAM/My_Learning/tree/master/0190-reverse-bits) |
 | [0980-unique-paths-iii](https://github.com/KaraniRAM/My_Learning/tree/master/0980-unique-paths-iii) |
 ## Matrix
