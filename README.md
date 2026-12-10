@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/KaraniRAM/My_Learning/tree/master/1572-matrix-diagonal-sum) |
 | [2097-valid-arrangement-of-pairs](https://github.com/KaraniRAM/My_Learning/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/KaraniRAM/My_Learning/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/KaraniRAM/My_Learning/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/KaraniRAM/My_Learning/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/KaraniRAM/My_Learning/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/KaraniRAM/My_Learning/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/KaraniRAM/My_Learning/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/KaraniRAM/My_Learning/tree/master/0059-spiral-matrix-ii) |
 | [0735-asteroid-collision](https://github.com/KaraniRAM/My_Learning/tree/master/0735-asteroid-collision) |
+| [2295-replace-elements-in-an-array](https://github.com/KaraniRAM/My_Learning/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/KaraniRAM/My_Learning/tree/master/3360-stone-removal-game) |
 ## Divide and Conquer
 |  |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/KaraniRAM/My_Learning/tree/master/0904-fruit-into-baskets) |
 | [1202-smallest-string-with-swaps](https://github.com/KaraniRAM/My_Learning/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/KaraniRAM/My_Learning/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/KaraniRAM/My_Learning/tree/master/2295-replace-elements-in-an-array) |
 | [3934-smallest-unique-subarray](https://github.com/KaraniRAM/My_Learning/tree/master/3934-smallest-unique-subarray) |
 ## String
 |  |
