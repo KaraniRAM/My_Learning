@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/KaraniRAM/My_Learning/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0986-interval-list-intersections](https://github.com/KaraniRAM/My_Learning/tree/master/0986-interval-list-intersections) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/KaraniRAM/My_Learning/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3983-subsequence-after-one-replacement](https://github.com/KaraniRAM/My_Learning/tree/master/3983-subsequence-after-one-replacement) |
 ## Sweep Line
 |  |
 | ------- |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/KaraniRAM/My_Learning/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/KaraniRAM/My_Learning/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/KaraniRAM/My_Learning/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/KaraniRAM/My_Learning/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
