@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/KaraniRAM/My_Learning/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KaraniRAM/My_Learning/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KaraniRAM/My_Learning/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/KaraniRAM/My_Learning/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/KaraniRAM/My_Learning/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/KaraniRAM/My_Learning/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/KaraniRAM/My_Learning/tree/master/0054-spiral-matrix) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/KaraniRAM/My_Learning/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/KaraniRAM/My_Learning/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/KaraniRAM/My_Learning/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/KaraniRAM/My_Learning/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/KaraniRAM/My_Learning/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KaraniRAM/My_Learning/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KaraniRAM/My_Learning/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KaraniRAM/My_Learning/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/KaraniRAM/My_Learning/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/KaraniRAM/My_Learning/tree/master/0042-trapping-rain-water) |
 | [0986-interval-list-intersections](https://github.com/KaraniRAM/My_Learning/tree/master/0986-interval-list-intersections) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/KaraniRAM/My_Learning/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3983-subsequence-after-one-replacement](https://github.com/KaraniRAM/My_Learning/tree/master/3983-subsequence-after-one-replacement) |
@@ -220,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/KaraniRAM/My_Learning/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/KaraniRAM/My_Learning/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/KaraniRAM/My_Learning/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/KaraniRAM/My_Learning/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/KaraniRAM/My_Learning/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/KaraniRAM/My_Learning/tree/master/0735-asteroid-collision) |
@@ -308,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/KaraniRAM/My_Learning/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/KaraniRAM/My_Learning/tree/master/0496-next-greater-element-i) |
 ## Eulerian Circuit
 |  |
