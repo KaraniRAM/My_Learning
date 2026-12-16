@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2333-minimum-sum-of-squared-difference](https://github.com/KaraniRAM/My_Learning/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/KaraniRAM/My_Learning/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/KaraniRAM/My_Learning/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/KaraniRAM/My_Learning/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/KaraniRAM/My_Learning/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/KaraniRAM/My_Learning/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/KaraniRAM/My_Learning/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/KaraniRAM/My_Learning/tree/master/0931-minimum-falling-path-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/KaraniRAM/My_Learning/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/KaraniRAM/My_Learning/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/KaraniRAM/My_Learning/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Breadth-First Search
 |  |
 | ------- |
