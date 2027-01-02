@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/KaraniRAM/My_Learning/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KaraniRAM/My_Learning/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/KaraniRAM/My_Learning/tree/master/0134-gas-station) |
+| [0169-majority-element](https://github.com/KaraniRAM/My_Learning/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/KaraniRAM/My_Learning/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/KaraniRAM/My_Learning/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/KaraniRAM/My_Learning/tree/master/0435-non-overlapping-intervals) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/KaraniRAM/My_Learning/tree/master/0056-merge-intervals) |
+| [0169-majority-element](https://github.com/KaraniRAM/My_Learning/tree/master/0169-majority-element) |
 | [0435-non-overlapping-intervals](https://github.com/KaraniRAM/My_Learning/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/KaraniRAM/My_Learning/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/KaraniRAM/My_Learning/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -169,10 +171,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/KaraniRAM/My_Learning/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/KaraniRAM/My_Learning/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/KaraniRAM/My_Learning/tree/master/0190-reverse-bits) |
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/KaraniRAM/My_Learning/tree/master/0169-majority-element) |
 | [0424-longest-repeating-character-replacement](https://github.com/KaraniRAM/My_Learning/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/KaraniRAM/My_Learning/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/KaraniRAM/My_Learning/tree/master/0904-fruit-into-baskets) |
@@ -340,4 +344,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/KaraniRAM/My_Learning/tree/master/0278-first-bad-version) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/KaraniRAM/My_Learning/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/KaraniRAM/My_Learning/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
